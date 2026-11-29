@@ -1,5 +1,17 @@
 [
   {
+    "keyword": "koala ai vs jasper for programmatic seo",
+    "cluster": "writing-ai",
+    "intent": "commercial",
+    "est_volume": 320,
+    "est_difficulty": 19,
+    "format": "comparison",
+    "why_winnable": "Jasper is a generalist tool; Koala AI is built for SEOs. This comparison targets the 'pSEO' niche which is underserved by mainstream review sites.",
+    "search_promise": "A data-driven test showing which tool produces better-structured articles for bulk publishing and Google ranking.",
+    "slug": "koala-ai-vs-jasper-for-programmatic-seo",
+    "paid_tool": "Koala AI"
+  },
+  {
     "keyword": "elevenlabs vs wellsaid labs for corporate training videos",
     "cluster": "voice-ai",
     "intent": "commercial",
