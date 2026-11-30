@@ -12,6 +12,18 @@
     "paid_tool": "ElevenLabs"
   },
   {
+    "keyword": "elevenlabs vs wellsaid labs for corporate voiceover",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 340,
+    "est_difficulty": 27,
+    "format": "comparison",
+    "why_winnable": "Specific commercial matchup focused on corporate eLearning and brand video standards, bypassing generic TTS search results.",
+    "search_promise": "Audio quality audio samples comparison, enterprise seat pricing breakdown, and commercial licensing term analysis.",
+    "slug": "elevenlabs-vs-wellsaid-labs-for-corporate-voiceover",
+    "paid_tool": "ElevenLabs"
+  },
+  {
     "keyword": "best ai voice generator for e learning courses",
     "cluster": "voice-ai",
     "intent": "commercial",
@@ -69,42 +81,6 @@
     "why_winnable": "Creators are looking for global reach; this targets the 'how-to' intent which leads naturally to tool recommendations.",
     "search_promise": "A workflow for exporting SRT files and using ElevenLabs or Rask to sync audio in new languages.",
     "slug": "how-to-translate-youtube-videos-with-ai-dubbing",
-    "paid_tool": ""
-  },
-  {
-    "keyword": "speechify vs naturalreader for proofreading long articles",
-    "cluster": "voice-ai",
-    "intent": "commercial",
-    "est_volume": 310,
-    "est_difficulty": 19,
-    "format": "comparison",
-    "why_winnable": "Focuses on content editors and writers using TTS for audio proofreading rather than broad accessibility search queries.",
-    "search_promise": "Detailed verdict on voice naturalness during long-form playback, document format support (DOCX, PDF, web), and subscription value.",
-    "slug": "speechify-vs-naturalreader-for-proofreading-long-articles",
-    "paid_tool": "Speechify"
-  },
-  {
-    "keyword": "elevenlabs vs wellsaid labs for corporate voiceover",
-    "cluster": "voice-ai",
-    "intent": "commercial",
-    "est_volume": 340,
-    "est_difficulty": 27,
-    "format": "comparison",
-    "why_winnable": "Specific commercial matchup focused on corporate eLearning and brand video standards, bypassing generic TTS search results.",
-    "search_promise": "Audio quality audio samples comparison, enterprise seat pricing breakdown, and commercial licensing term analysis.",
-    "slug": "elevenlabs-vs-wellsaid-labs-for-corporate-voiceover",
-    "paid_tool": "ElevenLabs"
-  },
-  {
-    "keyword": "best ai caption generator for faceless tiktok videos",
-    "cluster": "video-ai",
-    "intent": "commercial",
-    "est_volume": 590,
-    "est_difficulty": 25,
-    "format": "listicle",
-    "why_winnable": "Hyper-focused on short-form faceless creators needing animated kinetic typography without broad SEO competition.",
-    "search_promise": "Ranked review of 5 auto-caption tools supporting dynamic preset styles, vertical video exports, and mobile/desktop workflows.",
-    "slug": "best-ai-caption-generator-for-faceless-tiktok-videos",
     "paid_tool": ""
   }
 ]
