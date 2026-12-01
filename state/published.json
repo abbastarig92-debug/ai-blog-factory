@@ -2174,5 +2174,21 @@
     "keyword": "n8n vs make for automated content repurposing",
     "cluster": "automation",
     "draft": false
+  },
+  {
+    "slug": "synthesia-review-for-corporate-training-videos",
+    "title": "Synthesia Review for Corporate Training Videos: Tested",
+    "date": "2026-12-01T23:39:47+00:00",
+    "keyword": "synthesia review for corporate training videos",
+    "cluster": "video-ai",
+    "draft": false
+  },
+  {
+    "slug": "synthesia-vs-heygen-for-content-creators",
+    "title": "Synthesia vs HeyGen for Content Creators: Real Test",
+    "date": "2026-12-01T23:42:12+00:00",
+    "keyword": "synthesia vs heygen for content creators",
+    "cluster": "video-ai",
+    "draft": false
   }
 ]

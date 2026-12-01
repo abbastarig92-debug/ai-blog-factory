@@ -1,5 +1,29 @@
 [
   {
+    "keyword": "elevenlabs vs wellsaid labs for voiceover",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 300,
+    "est_difficulty": 22,
+    "format": "comparison",
+    "why_winnable": "Both tools are premium audio contenders, but few authoritative sites compare them specifically on commercial voiceover workflows, leaving room for an objective test-driven guide.",
+    "search_promise": "Embedded audio comparisons for narration and promo styles, emotional inflection control breakdowns, commercial licensing rights fine print, and a price-to-character ratio matrix.",
+    "slug": "elevenlabs-vs-wellsaid-labs-for-voiceover",
+    "paid_tool": "ElevenLabs"
+  },
+  {
+    "keyword": "speechify vs naturalreader for students",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 450,
+    "est_difficulty": 24,
+    "format": "comparison",
+    "why_winnable": "Captures high-intent academic searchers looking for practical textbook reading solutions rather than general consumer TTS, outranking broad software roundups by focusing on mobile OCR and PDF usability.",
+    "search_promise": "Direct audio sample comparison of textbook reading voices, mobile scanning speed benchmarks, student discount pricing comparison, and a clear recommendation based on study habits.",
+    "slug": "speechify-vs-naturalreader-for-students",
+    "paid_tool": "Speechify"
+  },
+  {
     "keyword": "elevenlabs vs wellsaid labs for e-learning",
     "cluster": "voice-ai",
     "intent": "commercial",
