@@ -1,7 +1,11 @@
 {
   "published": [
-    "synthesia-review-for-corporate-training-videos",
-    "synthesia-vs-heygen-for-content-creators"
+    "speechify-vs-naturalreader-for-students"
   ],
-  "failed": []
+  "failed": [
+    {
+      "title": "ElevenLabs vs WellSaid Labs: Which AI Voice Engine Wins for Video Production?",
+      "error": "فشل نداء النموذج بعد 4 محاولات: كل موديلات Gemini المتاحة مزدحمة الآن — آخر خطأ: Gemini HTTP 503 على models/gemini-flash-latest:generateContent — {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    }
+  ]
 }
