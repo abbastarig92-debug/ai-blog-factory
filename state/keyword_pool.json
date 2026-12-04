@@ -1,29 +1,5 @@
 [
   {
-    "keyword": "elevenlabs vs wellsaid labs for corporate voiceover",
-    "cluster": "voice-ai",
-    "intent": "commercial",
-    "est_volume": 340,
-    "est_difficulty": 27,
-    "format": "comparison",
-    "why_winnable": "Specific commercial matchup focused on corporate eLearning and brand video standards, bypassing generic TTS search results.",
-    "search_promise": "Audio quality audio samples comparison, enterprise seat pricing breakdown, and commercial licensing term analysis.",
-    "slug": "elevenlabs-vs-wellsaid-labs-for-corporate-voiceover",
-    "paid_tool": "ElevenLabs"
-  },
-  {
-    "keyword": "elevenlabs vs wellsaid labs for corporate training narration",
-    "cluster": "voice-ai",
-    "intent": "transactional",
-    "est_volume": 210,
-    "est_difficulty": 28,
-    "format": "comparison",
-    "why_winnable": "WellSaid Labs is the incumbent in corporate spaces, but ElevenLabs' lower price point and new 'Professional Voice Cloning' make this a high-value comparison.",
-    "search_promise": "An analysis of voice stability, commercial licensing rights, and API ease-of-use for L&D professionals and HR departments.",
-    "slug": "elevenlabs-vs-wellsaid-labs-for-corporate-training-narration",
-    "paid_tool": "ElevenLabs"
-  },
-  {
     "keyword": "best speechify alternatives for listening to kindle books",
     "cluster": "voice-ai",
     "intent": "informational",
