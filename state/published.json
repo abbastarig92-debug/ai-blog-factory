@@ -2230,5 +2230,21 @@
     "keyword": "elevenlabs vs wellsaid labs for corporate training narration",
     "cluster": "voice-ai",
     "draft": false
+  },
+  {
+    "slug": "automate-blog-post-generation-koala-ai",
+    "title": "How to Automate Blog Post Generation with Koala AI",
+    "date": "2026-12-04T22:00:56+00:00",
+    "keyword": "how to automate blog post generation with koala ai",
+    "cluster": "automation",
+    "draft": false
+  },
+  {
+    "slug": "koala-ai-vs-jasper-ai-for-niche-blogging",
+    "title": "Koala AI vs Jasper AI for Niche Blogging: Which Wins?",
+    "date": "2026-12-04T22:08:23+00:00",
+    "keyword": "koala ai vs jasper ai for niche blogging",
+    "cluster": "writing-ai",
+    "draft": false
   }
 ]

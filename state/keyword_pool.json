@@ -1,5 +1,29 @@
 [
   {
+    "keyword": "is speechify premium worth it for content creators",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 340,
+    "est_difficulty": 21,
+    "format": "review",
+    "why_winnable": "Long-tail modifier target targeting creators reviewing audio script proofreading tools rather than standard student audiobooks.",
+    "search_promise": "Clear breakdown of premium feature ROI for script writers, commercial licensing rights explanation, and cheaper creator alternatives.",
+    "slug": "is-speechify-premium-worth-it-for-content-creators",
+    "paid_tool": "Speechify"
+  },
+  {
+    "keyword": "elevenlabs vs wellsaid labs for corporate elearning",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 290,
+    "est_difficulty": 26,
+    "format": "comparison",
+    "why_winnable": "Highly specific enterprise/course creator niche query dominated by generic product pages rather than detailed hands-on reviews.",
+    "search_promise": "Voice naturalness samples for long-form training modules, team seat pricing breakdown, and voice cloning licensing policies.",
+    "slug": "elevenlabs-vs-wellsaid-labs-for-corporate-elearning",
+    "paid_tool": "ElevenLabs"
+  },
+  {
     "keyword": "best speechify alternatives for listening to kindle books",
     "cluster": "voice-ai",
     "intent": "informational",
