@@ -12,6 +12,18 @@
     "paid_tool": "Speechify"
   },
   {
+    "keyword": "best ai voice generator for powerpoint presentations",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 300,
+    "est_difficulty": 22,
+    "format": "listicle",
+    "why_winnable": "Current search results consist of outdated Microsoft support threads and generic TTS tools that lack direct slide sync and corporate voice modulation.",
+    "search_promise": "Curated shortlist of AI voice platforms that support slide-by-slide audio timing, WAV/MP3 batch export, and natural corporate narration (featuring ElevenLabs and Speechify).",
+    "slug": "best-ai-voice-generator-for-powerpoint-presentations",
+    "paid_tool": ""
+  },
+  {
     "keyword": "best ai voice generator for e learning courses",
     "cluster": "voice-ai",
     "intent": "commercial",
