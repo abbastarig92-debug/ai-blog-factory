@@ -1,5 +1,17 @@
 [
   {
+    "keyword": "is elevenlabs worth it for video sales letters",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 320,
+    "est_difficulty": 19,
+    "format": "review",
+    "why_winnable": "Hyper-focused intent evaluated through sales conversion ROI rather than generic audio tech stats.",
+    "search_promise": "Direct audio comparison samples of AI vs human VSL voiceovers, breakdown of commercial license rights, and cost-per-minute analysis.",
+    "slug": "is-elevenlabs-worth-it-for-video-sales-letters",
+    "paid_tool": "ElevenLabs"
+  },
+  {
     "keyword": "best speechify alternatives for listening to kindle books",
     "cluster": "voice-ai",
     "intent": "informational",
