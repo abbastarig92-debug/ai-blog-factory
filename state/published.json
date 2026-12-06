@@ -2294,5 +2294,21 @@
     "keyword": "koala ai vs jasper ai for blog post writing",
     "cluster": "writing-ai",
     "draft": false
+  },
+  {
+    "slug": "is-elevenlabs-worth-it-for-vsls",
+    "title": "Is ElevenLabs Worth It for Video Sales Letters? (2024 Review)",
+    "date": "2026-12-06T21:51:02+00:00",
+    "keyword": "is elevenlabs worth it for video sales letters",
+    "cluster": "voice-ai",
+    "draft": false
+  },
+  {
+    "slug": "speechify-alternatives-listening-kindle-books",
+    "title": "7 Best Speechify Alternatives for Listening to Kindle Books",
+    "date": "2026-12-06T21:53:09+00:00",
+    "keyword": "best speechify alternatives for listening to kindle books",
+    "cluster": "voice-ai",
+    "draft": true
   }
 ]

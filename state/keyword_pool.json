@@ -1,29 +1,5 @@
 [
   {
-    "keyword": "is elevenlabs worth it for video sales letters",
-    "cluster": "voice-ai",
-    "intent": "commercial",
-    "est_volume": 320,
-    "est_difficulty": 19,
-    "format": "review",
-    "why_winnable": "Hyper-focused intent evaluated through sales conversion ROI rather than generic audio tech stats.",
-    "search_promise": "Direct audio comparison samples of AI vs human VSL voiceovers, breakdown of commercial license rights, and cost-per-minute analysis.",
-    "slug": "is-elevenlabs-worth-it-for-video-sales-letters",
-    "paid_tool": "ElevenLabs"
-  },
-  {
-    "keyword": "best speechify alternatives for listening to kindle books",
-    "cluster": "voice-ai",
-    "intent": "informational",
-    "est_volume": 320,
-    "est_difficulty": 19,
-    "format": "alternatives",
-    "why_winnable": "Kindle users are a massive sub-segment looking for specific TTS workarounds that the main Speechify marketing doesn't always address clearly.",
-    "search_promise": "A curated list of text-to-speech tools and browser extensions that successfully bypass Kindle's formatting restrictions for audio listening.",
-    "slug": "best-speechify-alternatives-for-listening-to-kindle-books",
-    "paid_tool": "Speechify"
-  },
-  {
     "keyword": "best ai voice generator for powerpoint presentations",
     "cluster": "voice-ai",
     "intent": "commercial",
