@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "gsc_connected": false,
   "actions": [
     {
@@ -39,6 +39,12 @@
       "queries": []
     },
     {
+      "slug": "automate-wordpress-posts-n8n-chatgpt",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "automate-youtube-shorts-with-n8n",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
@@ -58,6 +64,12 @@
     },
     {
       "slug": "best-ai-content-detector-freelance-editors",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "best-ai-image-generator-childrens-book-illustrations",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
       "queries": []
@@ -93,6 +105,12 @@
       "queries": []
     },
     {
+      "slug": "best-ai-seo-tool-small-shopify-stores",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "best-ai-thumbnail-maker-for-vlogs",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
@@ -117,13 +135,37 @@
       "queries": []
     },
     {
+      "slug": "best-ai-video-generator-local-business",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "best-ai-voice-dubbing-youtube-shorts",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
       "queries": []
     },
     {
+      "slug": "best-ai-voice-generator-audiobooks-free",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "best-ai-voice-generator-faceless-horror",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "best-ai-writer-real-estate-listings",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "best-ai-writing-tool-amazon-affiliate-sites",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
       "queries": []
@@ -165,6 +207,12 @@
       "queries": []
     },
     {
+      "slug": "best-koala-ai-alternatives-bulk-generation",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "best-n8n-nodes-for-scraping-content",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
@@ -172,6 +220,12 @@
     },
     {
       "slug": "best-n8n-nodes-social-media-listening",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "best-n8n-workflow-automated-linkedin-outreach",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
       "queries": []
@@ -207,7 +261,19 @@
       "queries": []
     },
     {
+      "slug": "build-ai-research-agent-n8n",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "bypass-ai-content-detectors-client-work",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "clean-podcast-audio-noise-ai",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
       "queries": []
@@ -219,7 +285,25 @@
       "queries": []
     },
     {
+      "slug": "connect-n8n-google-sheets-leads",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "consistent-ai-characters-brand-storytelling",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "create-animated-video-intros-runway-gen-2",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "create-professional-ai-headshots-free",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
       "queries": []
@@ -261,6 +345,12 @@
       "queries": []
     },
     {
+      "slug": "elevenlabs-vs-fliki-youtube-voiceovers",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "elevenlabs-vs-lovo-ai-video-creators",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
@@ -268,6 +358,12 @@
     },
     {
       "slug": "elevenlabs-vs-play-ht-for-audiobooks",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "faceless-youtube-videos-ai-free",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
       "queries": []
@@ -309,7 +405,19 @@
       "queries": []
     },
     {
+      "slug": "is-speechify-worth-it-voice-actors",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "is-synthesia-worth-it-product-demos",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "is-synthesia-worth-it-youtube-explainers",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
       "queries": []
@@ -417,6 +525,12 @@
       "queries": []
     },
     {
+      "slug": "speechify-vs-pocket-audio-articles",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "speechify-worth-it-heavy-kindle-readers",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
@@ -453,6 +567,18 @@
       "queries": []
     },
     {
+      "slug": "synthesia-vs-heygen-personalized-sales-videos",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "synthesia-vs-hourone-corporate-onboarding",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "upscale-low-resolution-photos-ai-free",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
@@ -466,6 +592,12 @@
     },
     {
       "slug": "writesonic-vs-copy-ai-social-media-captions",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "zapier-alternatives-small-marketing-agencies",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
       "queries": []

@@ -70,5 +70,53 @@
     "search_promise": "A workflow for exporting SRT files and using ElevenLabs or Rask to sync audio in new languages.",
     "slug": "how-to-translate-youtube-videos-with-ai-dubbing",
     "paid_tool": ""
+  },
+  {
+    "keyword": "koala ai vs surfer seo for automated content optimization",
+    "cluster": "writing-ai",
+    "intent": "commercial",
+    "est_volume": 380,
+    "est_difficulty": 29,
+    "format": "comparison",
+    "why_winnable": "Targets users looking for a more automated, AI-first alternative to the industry standard Surfer SEO for bulk publishing.",
+    "search_promise": "A direct comparison of SEO scores and content quality produced by both tools for a test keyword in a live niche site environment.",
+    "slug": "koala-ai-vs-surfer-seo-for-automated-content-optimization",
+    "paid_tool": "Koala AI"
+  },
+  {
+    "keyword": "synthesia vs heygen for personalized video sales messages",
+    "cluster": "video-ai",
+    "intent": "commercial",
+    "est_volume": 450,
+    "est_difficulty": 31,
+    "format": "comparison",
+    "why_winnable": "HeyGen is a rising competitor; comparing it to market leader Synthesia for a specific B2B sales use case captures high-intent traffic before the big review sites catch up.",
+    "search_promise": "A feature-by-feature breakdown of avatar realism, lip-sync quality, and API capabilities for automated sales outreach.",
+    "slug": "synthesia-vs-heygen-for-personalized-video-sales-messages",
+    "paid_tool": "Synthesia"
+  },
+  {
+    "keyword": "best speechify alternatives for listening to technical documentation",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 210,
+    "est_difficulty": 19,
+    "format": "alternatives",
+    "why_winnable": "Highly specific audience (developers/engineers) looking for better handling of code snippets and technical jargon that standard TTS tools often fail at.",
+    "search_promise": "A curated list of TTS tools that correctly pronounce technical terms and offer better pricing for long-form documentation reading.",
+    "slug": "best-speechify-alternatives-for-listening-to-technical-documentation",
+    "paid_tool": "Speechify"
+  },
+  {
+    "keyword": "koala ai review for automated niche site content",
+    "cluster": "writing-ai",
+    "intent": "commercial",
+    "est_volume": 250,
+    "est_difficulty": 15,
+    "format": "review",
+    "why_winnable": "Direct tool review for a specific niche audience has high conversion rates and low competition from generic tech blogs that focus on ChatGPT.",
+    "search_promise": "A real-world ROI analysis showing cost per article, ease of WordPress integration, and ranking results for a 100-article test site.",
+    "slug": "koala-ai-review-for-automated-niche-site-content",
+    "paid_tool": "Koala AI"
   }
 ]
