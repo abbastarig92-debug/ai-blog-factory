@@ -1,29 +1,5 @@
 [
   {
-    "keyword": "koala ai vs surfer seo for automated content optimization",
-    "cluster": "writing-ai",
-    "intent": "commercial",
-    "est_volume": 380,
-    "est_difficulty": 29,
-    "format": "comparison",
-    "why_winnable": "Targets users looking for a more automated, AI-first alternative to the industry standard Surfer SEO for bulk publishing.",
-    "search_promise": "A direct comparison of SEO scores and content quality produced by both tools for a test keyword in a live niche site environment.",
-    "slug": "koala-ai-vs-surfer-seo-for-automated-content-optimization",
-    "paid_tool": "Koala AI"
-  },
-  {
-    "keyword": "best speechify alternatives for listening to technical documentation",
-    "cluster": "voice-ai",
-    "intent": "commercial",
-    "est_volume": 210,
-    "est_difficulty": 19,
-    "format": "alternatives",
-    "why_winnable": "Highly specific audience (developers/engineers) looking for better handling of code snippets and technical jargon that standard TTS tools often fail at.",
-    "search_promise": "A curated list of TTS tools that correctly pronounce technical terms and offer better pricing for long-form documentation reading.",
-    "slug": "best-speechify-alternatives-for-listening-to-technical-documentation",
-    "paid_tool": "Speechify"
-  },
-  {
     "keyword": "best ai voice generator for powerpoint presentations",
     "cluster": "voice-ai",
     "intent": "commercial",
