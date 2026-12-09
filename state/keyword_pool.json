@@ -1,29 +1,5 @@
 [
   {
-    "keyword": "koala ai vs jasper for affiliate niche sites",
-    "cluster": "writing-ai",
-    "intent": "commercial",
-    "est_volume": 390,
-    "est_difficulty": 22,
-    "format": "comparison",
-    "why_winnable": "Extremely specific long-tail buyer intent phrase where affiliate site owners want to compare automated article builders against expensive brand-name writers.",
-    "search_promise": "Real SEO output quality tests, Amazon API integration capabilities, and cost-per-article calculation comparing both platforms.",
-    "slug": "koala-ai-vs-jasper-for-affiliate-niche-sites",
-    "paid_tool": "Koala AI"
-  },
-  {
-    "keyword": "speechify vs naturalreader for content editing",
-    "cluster": "voice-ai",
-    "intent": "commercial",
-    "est_volume": 450,
-    "est_difficulty": 27,
-    "format": "comparison",
-    "why_winnable": "Targets creators and writers using text-to-speech for proofreading script drafts. Low competition as most SERP results target general dyslexia or student use cases.",
-    "search_promise": "Audio quality comparison, playback speed controls, and workflow efficiency review tailored for audio proofreading and script editing.",
-    "slug": "speechify-vs-naturalreader-for-content-editing",
-    "paid_tool": "Speechify"
-  },
-  {
     "keyword": "elevenlabs vs wellsaid labs for commercial voiceovers",
     "cluster": "voice-ai",
     "intent": "commercial",
