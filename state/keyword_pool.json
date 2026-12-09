@@ -1,5 +1,17 @@
 [
   {
+    "keyword": "elevenlabs vs play ht for ai voice cloning",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 410,
+    "est_difficulty": 27,
+    "format": "comparison",
+    "why_winnable": "Focuses strictly on voice cloning accuracy, targeting developers and audio creators looking for high-fidelity custom voices.",
+    "search_promise": "Audio clip quality comparisons, latency benchmarks, commercial licensing terms, and minimum voice sample requirements.",
+    "slug": "elevenlabs-vs-play-ht-for-ai-voice-cloning",
+    "paid_tool": "ElevenLabs"
+  },
+  {
     "keyword": "elevenlabs vs wellsaid labs for commercial voiceovers",
     "cluster": "voice-ai",
     "intent": "commercial",
