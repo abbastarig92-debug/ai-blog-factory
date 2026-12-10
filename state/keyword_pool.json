@@ -1,29 +1,5 @@
 [
   {
-    "keyword": "elevenlabs vs play ht for ai voice cloning",
-    "cluster": "voice-ai",
-    "intent": "commercial",
-    "est_volume": 410,
-    "est_difficulty": 27,
-    "format": "comparison",
-    "why_winnable": "Focuses strictly on voice cloning accuracy, targeting developers and audio creators looking for high-fidelity custom voices.",
-    "search_promise": "Audio clip quality comparisons, latency benchmarks, commercial licensing terms, and minimum voice sample requirements.",
-    "slug": "elevenlabs-vs-play-ht-for-ai-voice-cloning",
-    "paid_tool": "ElevenLabs"
-  },
-  {
-    "keyword": "elevenlabs vs wellsaid labs for commercial voiceovers",
-    "cluster": "voice-ai",
-    "intent": "commercial",
-    "est_volume": 480,
-    "est_difficulty": 29,
-    "format": "comparison",
-    "why_winnable": "Compares two premium voice engines strictly for commercial audio ads and video sales letters, bypassing generic voice generator query traffic.",
-    "search_promise": "Side-by-side audio samples, commercial licensing terms comparison, and API pricing breakdown for commercial production.",
-    "slug": "elevenlabs-vs-wellsaid-labs-for-commercial-voiceovers",
-    "paid_tool": "ElevenLabs"
-  },
-  {
     "keyword": "best ai voice generator for powerpoint presentations",
     "cluster": "voice-ai",
     "intent": "commercial",
