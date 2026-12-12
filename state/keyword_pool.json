@@ -1,5 +1,17 @@
 [
   {
+    "keyword": "synthesia vs heygen for solo creators",
+    "cluster": "video-ai",
+    "intent": "comparison",
+    "est_volume": 590,
+    "est_difficulty": 26,
+    "format": "comparison",
+    "why_winnable": "Most comparisons cater to enterprise video budgets. A transparent feature-versus-price matrix focused on solopreneur constraints will easily outrank shallow corporate comparison charts.",
+    "search_promise": "A direct comparison table showing pricing tiers, avatar realism, custom voice cloning ease, and rendering speed limits for individual users without agency budgets.",
+    "slug": "synthesia-vs-heygen-for-solo-creators",
+    "paid_tool": "Synthesia"
+  },
+  {
     "keyword": "best ai voice generator for powerpoint presentations",
     "cluster": "voice-ai",
     "intent": "commercial",
