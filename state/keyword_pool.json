@@ -12,6 +12,18 @@
     "paid_tool": "Synthesia"
   },
   {
+    "keyword": "speechify vs elevenlabs for text to speech narration",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 390,
+    "est_difficulty": 22,
+    "format": "comparison",
+    "why_winnable": "Direct head-to-head evaluation targeting content creators picking audio tools. Searchers want audio quality samples and feature trade-offs rather than generic landing pages.",
+    "search_promise": "Audio quality comparisons, pricing breakdowns per audio generation minute, emotional voice control analysis, and clear usage recommendations for narrators and creators.",
+    "slug": "speechify-vs-elevenlabs-for-text-to-speech-narration",
+    "paid_tool": "ElevenLabs"
+  },
+  {
     "keyword": "best ai voice generator for powerpoint presentations",
     "cluster": "voice-ai",
     "intent": "commercial",
