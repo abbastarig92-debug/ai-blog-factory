@@ -94,5 +94,53 @@
     "search_promise": "A workflow for exporting SRT files and using ElevenLabs or Rask to sync audio in new languages.",
     "slug": "how-to-translate-youtube-videos-with-ai-dubbing",
     "paid_tool": ""
+  },
+  {
+    "keyword": "synthesia vs heygen for personalized email marketing",
+    "cluster": "video-ai",
+    "intent": "commercial",
+    "est_volume": 320,
+    "est_difficulty": 28,
+    "format": "comparison",
+    "why_winnable": "While head terms for these tools are competitive, the specific use case of 'personalized email marketing' is a niche long-tail query that targets marketing teams looking for a specific integration workflow.",
+    "search_promise": "A direct comparison of API capabilities, credit costs for short-form video, and which tool's avatars look most natural in a small thumbnail preview for email embeds.",
+    "slug": "synthesia-vs-heygen-for-personalized-email-marketing",
+    "paid_tool": "Synthesia"
+  },
+  {
+    "keyword": "speechify vs naturalreader for reading industry reports",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 280,
+    "est_difficulty": 19,
+    "format": "comparison",
+    "why_winnable": "Most comparisons focus on students or dyslexia; targeting professionals who need to consume long-form industry PDFs and whitepapers is a high-intent, low-competition commercial angle.",
+    "search_promise": "A head-to-head on PDF parsing accuracy, mobile app stability for commuters, and which tool offers the most professional, non-robotic voices for business content.",
+    "slug": "speechify-vs-naturalreader-for-reading-industry-reports",
+    "paid_tool": "Speechify"
+  },
+  {
+    "keyword": "best elevenlabs alternatives for faceless storytelling channels",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 550,
+    "est_difficulty": 31,
+    "format": "alternatives",
+    "why_winnable": "Creators are constantly looking for 'the next big thing' in voice AI to differentiate their channel's sound. This long-tail variation avoids the generic 'best AI voice' competition.",
+    "search_promise": "A list of 5-7 AI voice tools that specialize in emotional range and narrative pacing specifically for storytelling, including pricing comparisons against ElevenLabs.",
+    "slug": "best-elevenlabs-alternatives-for-faceless-storytelling-channels",
+    "paid_tool": "ElevenLabs"
+  },
+  {
+    "keyword": "how to build an n8n workflow for automated pinterest marketing",
+    "cluster": "automation",
+    "intent": "informational",
+    "est_volume": 210,
+    "est_difficulty": 14,
+    "format": "how-to",
+    "why_winnable": "Pinterest automation is often dominated by expensive SaaS tools; an n8n tutorial appeals to the 'build-it-yourself' crowd looking for a cheaper, more customizable alternative.",
+    "search_promise": "A step-by-step guide to connecting an image source to the Pinterest API via n8n, including a downloadable JSON template for the workflow.",
+    "slug": "how-to-build-an-n8n-workflow-for-automated-pinterest-marketing",
+    "paid_tool": ""
   }
 ]
