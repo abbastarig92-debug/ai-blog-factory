@@ -1,29 +1,5 @@
 [
   {
-    "keyword": "synthesia vs heygen for personalized email marketing",
-    "cluster": "video-ai",
-    "intent": "commercial",
-    "est_volume": 320,
-    "est_difficulty": 28,
-    "format": "comparison",
-    "why_winnable": "While head terms for these tools are competitive, the specific use case of 'personalized email marketing' is a niche long-tail query that targets marketing teams looking for a specific integration workflow.",
-    "search_promise": "A direct comparison of API capabilities, credit costs for short-form video, and which tool's avatars look most natural in a small thumbnail preview for email embeds.",
-    "slug": "synthesia-vs-heygen-for-personalized-email-marketing",
-    "paid_tool": "Synthesia"
-  },
-  {
-    "keyword": "speechify vs naturalreader for reading industry reports",
-    "cluster": "voice-ai",
-    "intent": "commercial",
-    "est_volume": 280,
-    "est_difficulty": 19,
-    "format": "comparison",
-    "why_winnable": "Most comparisons focus on students or dyslexia; targeting professionals who need to consume long-form industry PDFs and whitepapers is a high-intent, low-competition commercial angle.",
-    "search_promise": "A head-to-head on PDF parsing accuracy, mobile app stability for commuters, and which tool offers the most professional, non-robotic voices for business content.",
-    "slug": "speechify-vs-naturalreader-for-reading-industry-reports",
-    "paid_tool": "Speechify"
-  },
-  {
     "keyword": "speechify vs elevenlabs for text to speech narration",
     "cluster": "voice-ai",
     "intent": "commercial",
