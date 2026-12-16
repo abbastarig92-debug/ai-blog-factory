@@ -1,29 +1,5 @@
 [
   {
-    "keyword": "speechify vs elevenlabs for text to speech narration",
-    "cluster": "voice-ai",
-    "intent": "commercial",
-    "est_volume": 390,
-    "est_difficulty": 22,
-    "format": "comparison",
-    "why_winnable": "Direct head-to-head evaluation targeting content creators picking audio tools. Searchers want audio quality samples and feature trade-offs rather than generic landing pages.",
-    "search_promise": "Audio quality comparisons, pricing breakdowns per audio generation minute, emotional voice control analysis, and clear usage recommendations for narrators and creators.",
-    "slug": "speechify-vs-elevenlabs-for-text-to-speech-narration",
-    "paid_tool": "ElevenLabs"
-  },
-  {
-    "keyword": "best elevenlabs alternatives for faceless storytelling channels",
-    "cluster": "voice-ai",
-    "intent": "commercial",
-    "est_volume": 550,
-    "est_difficulty": 31,
-    "format": "alternatives",
-    "why_winnable": "Creators are constantly looking for 'the next big thing' in voice AI to differentiate their channel's sound. This long-tail variation avoids the generic 'best AI voice' competition.",
-    "search_promise": "A list of 5-7 AI voice tools that specialize in emotional range and narrative pacing specifically for storytelling, including pricing comparisons against ElevenLabs.",
-    "slug": "best-elevenlabs-alternatives-for-faceless-storytelling-channels",
-    "paid_tool": "ElevenLabs"
-  },
-  {
     "keyword": "best ai voice generator for powerpoint presentations",
     "cluster": "voice-ai",
     "intent": "commercial",
