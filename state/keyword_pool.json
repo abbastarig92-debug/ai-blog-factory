@@ -1,5 +1,29 @@
 [
   {
+    "keyword": "synthesia vs heygen for customer onboarding videos",
+    "cluster": "video-ai",
+    "intent": "commercial",
+    "est_volume": 450,
+    "est_difficulty": 24,
+    "format": "comparison",
+    "why_winnable": "Focuses on a specific business use case rather than generic avatar generation, allowing long-tail ranking against low-authority blogs.",
+    "search_promise": "Direct side-by-side rendering quality comparison, avatar realism grade, and team plan pricing breakdown for SaaS onboarding.",
+    "slug": "synthesia-vs-heygen-for-customer-onboarding-videos",
+    "paid_tool": "Synthesia"
+  },
+  {
+    "keyword": "is elevenlabs worth it for solo podcast hosts",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 290,
+    "est_difficulty": 19,
+    "format": "review",
+    "why_winnable": "Addresses a specific creator buyer hesitation query that large tech review portals neglect to break down with actual audio tests.",
+    "search_promise": "Cost-per-episode breakdown using ElevenLabs voice cloning versus hiring voice actors, plus original audio samples.",
+    "slug": "is-elevenlabs-worth-it-for-solo-podcast-hosts",
+    "paid_tool": "ElevenLabs"
+  },
+  {
     "keyword": "best ai voice generator for powerpoint presentations",
     "cluster": "voice-ai",
     "intent": "commercial",
