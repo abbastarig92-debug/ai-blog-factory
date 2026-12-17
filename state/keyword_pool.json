@@ -1,5 +1,17 @@
 [
   {
+    "keyword": "speechify vs naturalreader for graduate students",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 480,
+    "est_difficulty": 25,
+    "format": "comparison",
+    "why_winnable": "Legacy review sites compare generic TTS apps for mobile users, leaving a clear opportunity to target post-grad students needing specific PDF/academic paper reading features.",
+    "search_promise": "Feature comparison table tailored to research papers, pricing breakdown with student discounts, and speed/voice quality audio samples.",
+    "slug": "speechify-vs-naturalreader-for-graduate-students",
+    "paid_tool": "Speechify"
+  },
+  {
     "keyword": "best ai voice generator for e learning courses",
     "cluster": "voice-ai",
     "intent": "commercial",
@@ -9,6 +21,18 @@
     "why_winnable": "Course creators need natural-sounding, clear voices for long-form educational content. This commercial intent keyword allows us to rank above generic tech blogs by focusing purely on educational use cases.",
     "search_promise": "A ranked list of the top AI voice generators evaluated specifically on pronunciation accuracy, multi-language support, and pricing for long-form course narration.",
     "slug": "best-ai-voice-generator-for-e-learning-courses",
+    "paid_tool": ""
+  },
+  {
+    "keyword": "best ai voice generator for faceless stoicism channels",
+    "cluster": "voice-ai",
+    "intent": "transactional",
+    "est_volume": 350,
+    "est_difficulty": 18,
+    "format": "listicle",
+    "why_winnable": "Faceless YouTube creators actively search for niche voice profiles (deep, calm, philosophical) which authoritative sites overlook in generic TTS roundups.",
+    "search_promise": "Curated list of deep/authoritative voice settings across top AI audio platforms with audio embeds and prompt configurations.",
+    "slug": "best-ai-voice-generator-for-faceless-stoicism-channels",
     "paid_tool": ""
   },
   {
