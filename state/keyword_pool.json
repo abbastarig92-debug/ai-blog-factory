@@ -1,5 +1,17 @@
 [
   {
+    "keyword": "speechify vs elevenlabs for content creators",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 320,
+    "est_difficulty": 24,
+    "format": "comparison",
+    "why_winnable": "Top results conflate Speechify's consumer text-to-speech app with its creator studio. High-intent searchers comparing commercial voice libraries find Reddit threads and forum posts rather than rigorous audio benchmarks.",
+    "search_promise": "Direct audio sample comparison, commercial licensing terms, and per-minute cost analysis to help creators decide between Speechify Studio's interface and ElevenLabs' emotional voice range.",
+    "slug": "speechify-vs-elevenlabs-for-content-creators",
+    "paid_tool": "ElevenLabs"
+  },
+  {
     "keyword": "speechify vs naturalreader for graduate students",
     "cluster": "voice-ai",
     "intent": "commercial",
