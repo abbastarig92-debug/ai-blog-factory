@@ -2630,5 +2630,21 @@
     "keyword": "synthesia vs heygen for video creators",
     "cluster": "video-ai",
     "draft": true
+  },
+  {
+    "slug": "speechify-vs-elevenlabs-for-content-creators",
+    "title": "Speechify vs ElevenLabs for Content Creators: Who Wins?",
+    "date": "2026-12-18T11:15:15+00:00",
+    "keyword": "speechify vs elevenlabs for content creators",
+    "cluster": "voice-ai",
+    "draft": false
+  },
+  {
+    "slug": "speechify-vs-naturalreader-for-graduate-students",
+    "title": "Speechify vs NaturalReader for Graduate Students Tested",
+    "date": "2026-12-18T11:30:15+00:00",
+    "keyword": "speechify vs naturalreader for graduate students",
+    "cluster": "voice-ai",
+    "draft": false
   }
 ]
