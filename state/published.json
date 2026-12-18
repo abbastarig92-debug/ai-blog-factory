@@ -2646,5 +2646,21 @@
     "keyword": "speechify vs naturalreader for graduate students",
     "cluster": "voice-ai",
     "draft": false
+  },
+  {
+    "slug": "synthesia-vs-heygen-for-youtube-creators",
+    "title": "Synthesia vs HeyGen for YouTube Creators: Tested",
+    "date": "2026-12-18T18:37:34+00:00",
+    "keyword": "synthesia vs heygen for youtube creators",
+    "cluster": "video-ai",
+    "draft": false
+  },
+  {
+    "slug": "elevenlabs-vs-murf-ai-video-creators",
+    "title": "ElevenLabs vs Murf AI for Video Creators: Tested",
+    "date": "2026-12-18T18:41:34+00:00",
+    "keyword": "elevenlabs vs murf ai for video creators",
+    "cluster": "voice-ai",
+    "draft": false
   }
 ]
