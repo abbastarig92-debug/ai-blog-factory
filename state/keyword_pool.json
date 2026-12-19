@@ -1,5 +1,17 @@
 [
   {
+    "keyword": "elevenlabs vs murf ai for youtube voiceovers",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 590,
+    "est_difficulty": 26,
+    "format": "comparison",
+    "why_winnable": "Most top-ranking articles lack playable, side-by-side audio samples showing emotion controls and pacing for fast-paced video essays, leaving an open lane for creator-focused real-world tests.",
+    "search_promise": "Embedded head-to-head audio clips testing identical YouTube scripts across both platforms, followed by a commercial licensing and pricing breakdown.",
+    "slug": "elevenlabs-vs-murf-ai-for-youtube-voiceovers",
+    "paid_tool": "ElevenLabs"
+  },
+  {
     "keyword": "best ai voice generator for faceless stoicism channels",
     "cluster": "voice-ai",
     "intent": "transactional",
