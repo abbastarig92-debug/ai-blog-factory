@@ -1,29 +1,5 @@
 [
   {
-    "keyword": "koala ai vs jasper for niche blog posts",
-    "cluster": "writing-ai",
-    "intent": "commercial",
-    "est_volume": 280,
-    "est_difficulty": 22,
-    "format": "comparison",
-    "why_winnable": "Directly compares two paid affiliate writing tools specifically for niche site builders looking for automated SEO workflows over general copywriting.",
-    "search_promise": "Real output quality tests comparing Koala AI and Jasper for automated SEO blog creation, including token cost per article and Amazon affiliate integration capabilities.",
-    "slug": "koala-ai-vs-jasper-for-niche-blog-posts",
-    "paid_tool": "Koala AI"
-  },
-  {
-    "keyword": "speechify vs naturalreaders for university students",
-    "cluster": "voice-ai",
-    "intent": "commercial",
-    "est_volume": 450,
-    "est_difficulty": 24,
-    "format": "comparison",
-    "why_winnable": "Student-focused comparative term with minimal SERP competition from major SEO software blogs, focusing strictly on study efficiency and pricing.",
-    "search_promise": "A clear comparison table of Speechify and NaturalReaders detailing OCR PDF reading accuracy, student discounts, and listening speed controls for study materials.",
-    "slug": "speechify-vs-naturalreaders-for-university-students",
-    "paid_tool": "Speechify"
-  },
-  {
     "keyword": "elevenlabs vs murf ai for podcast narration",
     "cluster": "voice-ai",
     "intent": "commercial",
