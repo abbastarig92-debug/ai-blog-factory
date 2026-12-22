@@ -2742,5 +2742,21 @@
     "keyword": "speechify vs naturalreaders for university students",
     "cluster": "voice-ai",
     "draft": true
+  },
+  {
+    "slug": "synthesia-vs-heygen-multilingual-marketing-videos",
+    "title": "Synthesia vs HeyGen for Multilingual Marketing Videos",
+    "date": "2026-12-22T12:39:33+00:00",
+    "keyword": "synthesia vs heygen for multilingual marketing videos",
+    "cluster": "video-ai",
+    "draft": false
+  },
+  {
+    "slug": "speechify-vs-naturalreader-studying-medical-textbooks",
+    "title": "Speechify vs NaturalReader for Studying Medical Textbooks",
+    "date": "2026-12-22T12:47:45+00:00",
+    "keyword": "speechify vs naturalreader for studying medical textbooks",
+    "cluster": "voice-ai",
+    "draft": false
   }
 ]

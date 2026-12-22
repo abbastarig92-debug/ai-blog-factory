@@ -12,6 +12,18 @@
     "paid_tool": "ElevenLabs"
   },
   {
+    "keyword": "elevenlabs vs murf ai for animated explainer videos",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 390,
+    "est_difficulty": 26,
+    "format": "comparison",
+    "why_winnable": "Compares two leading voice engines strictly on animation timing, emotion sliders, and commercial licensing rights rather than generic audio narration.",
+    "search_promise": "Direct audio sample comparison across character and commercial voice types, timeline sync ease, and an analysis of commercial usage rights.",
+    "slug": "elevenlabs-vs-murf-ai-for-animated-explainer-videos",
+    "paid_tool": "ElevenLabs"
+  },
+  {
     "keyword": "best ai voice generator for faceless stoicism channels",
     "cluster": "voice-ai",
     "intent": "transactional",
