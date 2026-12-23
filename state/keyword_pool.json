@@ -1,29 +1,5 @@
 [
   {
-    "keyword": "elevenlabs vs murf ai for podcast intro voiceover",
-    "cluster": "voice-ai",
-    "intent": "commercial",
-    "est_volume": 340,
-    "est_difficulty": 21,
-    "format": "comparison",
-    "why_winnable": "Extremely narrow commercial use case comparing audio emotion and realism for short branding intros, under-served by general voice generator overviews.",
-    "search_promise": "Audio sample clips comparing pitch control, atmospheric style flexibility, and licensing rights for podcast intros.",
-    "slug": "elevenlabs-vs-murf-ai-for-podcast-intro-voiceover",
-    "paid_tool": "ElevenLabs"
-  },
-  {
-    "keyword": "elevenlabs vs murf ai for podcast narration",
-    "cluster": "voice-ai",
-    "intent": "commercial",
-    "est_volume": 390,
-    "est_difficulty": 26,
-    "format": "comparison",
-    "why_winnable": "Focuses on podcast creators who need natural voice output, offering a clear head-to-head review that attracts high-converting audio creators.",
-    "search_promise": "Audio sample clips comparing ElevenLabs and Murf AI on voice emotion, pause naturalness, pricing tiers, and commercial usage rights for podcasters.",
-    "slug": "elevenlabs-vs-murf-ai-for-podcast-narration",
-    "paid_tool": "ElevenLabs"
-  },
-  {
     "keyword": "elevenlabs vs murf ai for animated explainer videos",
     "cluster": "voice-ai",
     "intent": "commercial",
