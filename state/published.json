@@ -2782,5 +2782,21 @@
     "keyword": "elevenlabs vs murf ai for podcast narration",
     "cluster": "voice-ai",
     "draft": false
+  },
+  {
+    "slug": "how-to-automate-faceless-youtube-channel-n8n",
+    "title": "Automate Faceless YouTube Channel with n8n: Full Blueprint",
+    "date": "2026-12-23T19:52:29+00:00",
+    "keyword": "how to automate faceless youtube channel with n8n",
+    "cluster": "automation",
+    "draft": false
+  },
+  {
+    "slug": "speechify-vs-naturalreader-proofreading-blog-posts",
+    "title": "Speechify vs NaturalReader for Proofreading Blog Posts",
+    "date": "2026-12-23T19:58:22+00:00",
+    "keyword": "speechify vs naturalreader for proofreading blog posts",
+    "cluster": "voice-ai",
+    "draft": false
   }
 ]

@@ -1,11 +1,7 @@
 {
   "published": [
-    "elevenlabs-vs-murf-ai-podcast-narration"
+    "how-to-automate-faceless-youtube-channel-n8n",
+    "speechify-vs-naturalreader-proofreading-blog-posts"
   ],
-  "failed": [
-    {
-      "title": "ElevenLabs vs Murf AI: The Best AI Voice Generator for Podcast Intros (2024 Comparison)",
-      "error": "فشل نداء النموذج بعد 4 محاولات: كل موديلات Gemini المتاحة مزدحمة الآن — آخر خطأ: Gemini انتهت المهلة (90s) على models/gemini-flash-latest:generateContent — timeout"
-    }
-  ]
+  "failed": []
 }
