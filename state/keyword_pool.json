@@ -1,5 +1,17 @@
 [
   {
+    "keyword": "speechify vs naturalreader for video voiceovers",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 310,
+    "est_difficulty": 21,
+    "format": "comparison",
+    "why_winnable": "Angles the comparison specifically toward content creation utility instead of accessibility/learning disability head terms.",
+    "search_promise": "Direct comparison of commercial voice licensing, natural cadence, audio export formats, and pricing.",
+    "slug": "speechify-vs-naturalreader-for-video-voiceovers",
+    "paid_tool": "Speechify"
+  },
+  {
     "keyword": "elevenlabs vs murf ai for animated explainer videos",
     "cluster": "voice-ai",
     "intent": "commercial",

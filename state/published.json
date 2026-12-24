@@ -2798,5 +2798,21 @@
     "keyword": "speechify vs naturalreader for proofreading blog posts",
     "cluster": "voice-ai",
     "draft": false
+  },
+  {
+    "slug": "automate-blog-content-publishing-n8n",
+    "title": "How to Automate Blog Content Publishing with n8n Fast",
+    "date": "2026-12-24T12:23:21+00:00",
+    "keyword": "how to automate blog content publishing with n8n",
+    "cluster": "automation",
+    "draft": false
+  },
+  {
+    "slug": "is-elevenlabs-worth-it-indie-podcasters",
+    "title": "Is ElevenLabs Worth It for Indie Podcasters? Real ROI",
+    "date": "2026-12-24T12:31:52+00:00",
+    "keyword": "is elevenlabs worth it for indie podcasters",
+    "cluster": "voice-ai",
+    "draft": false
   }
 ]
