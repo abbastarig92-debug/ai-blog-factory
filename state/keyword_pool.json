@@ -1,5 +1,29 @@
 [
   {
+    "keyword": "heygen vs synthesia for online course creators",
+    "cluster": "video-ai",
+    "intent": "commercial",
+    "est_volume": 450,
+    "est_difficulty": 26,
+    "format": "comparison",
+    "why_winnable": "Focuses on course creation mechanics (LMS export, voice matching, script length limits) rather than broad enterprise avatar features dominated by G2.",
+    "search_promise": "Clear breakdown of video generation speed, avatar realism for long-form lecture content, and total monthly cost per video hour.",
+    "slug": "heygen-vs-synthesia-for-online-course-creators",
+    "paid_tool": "Synthesia"
+  },
+  {
+    "keyword": "is speechify premium worth it for writers",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 380,
+    "est_difficulty": 19,
+    "format": "review",
+    "why_winnable": "Zero domain authority sites can easily rank for low-competition evaluation intent targeting long-form text proofreading use cases.",
+    "search_promise": "A honest breakdown comparing Speechify's free vs paid tier specifically for catching manuscript errors, pacing fatigue, and audio proofreading.",
+    "slug": "is-speechify-premium-worth-it-for-writers",
+    "paid_tool": "Speechify"
+  },
+  {
     "keyword": "best ai voice cloning tool for faceless youtube short clips",
     "cluster": "voice-ai",
     "intent": "commercial",
