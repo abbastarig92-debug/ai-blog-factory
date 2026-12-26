@@ -1,5 +1,17 @@
 [
   {
+    "keyword": "elevenlabs vs murf ai for elearning course creators",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 480,
+    "est_difficulty": 26,
+    "format": "comparison",
+    "why_winnable": "Course creators have hyper-specific needs (commercial rights, long-form stability, pitch editing). SERP is filled with broad general reviews rather than instructor-focused workflows.",
+    "search_promise": "Audio comparison clips for instructional tones, commercial licensing terms comparison, batch generation workflow demo, and clear pricing breakdown per hour of generated course content.",
+    "slug": "elevenlabs-vs-murf-ai-for-elearning-course-creators",
+    "paid_tool": "ElevenLabs"
+  },
+  {
     "keyword": "best ai voice cloning tool for faceless youtube short clips",
     "cluster": "voice-ai",
     "intent": "commercial",
