@@ -2894,5 +2894,21 @@
     "keyword": "koala ai vs jasper ai for niche blog writing",
     "cluster": "writing-ai",
     "draft": true
+  },
+  {
+    "slug": "automate-faceless-youtube-channel-n8n-elevenlabs",
+    "title": "How to Automate Faceless YouTube Channel: n8n & ElevenLabs",
+    "date": "2026-12-27T11:55:43+00:00",
+    "keyword": "how to automate faceless youtube channel with n8n and elevenlabs",
+    "cluster": "automation",
+    "draft": false
+  },
+  {
+    "slug": "speechify-alternatives-reading-screenplays-scripts",
+    "title": "Best Speechify Alternatives for Reading Screenplays and Scripts",
+    "date": "2026-12-27T12:05:16+00:00",
+    "keyword": "best speechify alternatives for reading screenplays and scripts",
+    "cluster": "voice-ai",
+    "draft": false
   }
 ]

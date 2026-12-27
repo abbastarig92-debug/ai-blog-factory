@@ -12,6 +12,18 @@
     "paid_tool": "ElevenLabs"
   },
   {
+    "keyword": "elevenlabs vs murf ai for youtube automation channels",
+    "cluster": "voice-ai",
+    "intent": "transactional",
+    "est_volume": 550,
+    "est_difficulty": 34,
+    "format": "comparison",
+    "why_winnable": "Focuses on the 'automation channel' niche which has high commercial intent but lower competition than general 'AI voice' head terms.",
+    "search_promise": "A direct comparison of voice realism, API pricing, and commercial rights for YouTube automation channel owners.",
+    "slug": "elevenlabs-vs-murf-ai-for-youtube-automation-channels",
+    "paid_tool": "ElevenLabs"
+  },
+  {
     "keyword": "best ai voice cloning tool for faceless youtube short clips",
     "cluster": "voice-ai",
     "intent": "commercial",
