@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "gsc_connected": false,
   "actions": [
     {
@@ -69,6 +69,12 @@
       "queries": []
     },
     {
+      "slug": "automated-faceless-tiktok-channel-n8n",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "best-ai-avatar-generator-b2b-outreach",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
@@ -81,6 +87,12 @@
       "queries": []
     },
     {
+      "slug": "best-ai-blog-writer-niche-websites",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "best-ai-blog-writer-shopify-stores",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
@@ -88,6 +100,12 @@
     },
     {
       "slug": "best-ai-content-detector-freelance-editors",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "best-ai-generator-visual-novel-artwork",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
       "queries": []
@@ -111,6 +129,12 @@
       "queries": []
     },
     {
+      "slug": "best-ai-logo-generator-tech-startups",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "best-ai-logo-generator-vector-graphics",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
@@ -123,6 +147,12 @@
       "queries": []
     },
     {
+      "slug": "best-ai-motion-graphics-generator-social-ads",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "best-ai-product-photography-amazon-fba",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
@@ -130,6 +160,12 @@
     },
     {
       "slug": "best-ai-product-photography-app-shopify",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "best-ai-product-photography-tools-etsy",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
       "queries": []
@@ -429,6 +465,12 @@
       "queries": []
     },
     {
+      "slug": "elevenlabs-review-foreign-language-dubbing",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "elevenlabs-vs-fliki-youtube-voiceovers",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
@@ -471,6 +513,12 @@
       "queries": []
     },
     {
+      "slug": "elevenlabs-worth-it-podcast-intro-voiceovers",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "faceless-youtube-videos-ai-free",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
@@ -484,6 +532,12 @@
     },
     {
       "slug": "free-text-to-video-ai-no-watermark",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "generate-automated-captions-capcut-chatgpt",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
       "queries": []
@@ -520,6 +574,12 @@
     },
     {
       "slug": "is-elevenlabs-worth-it-podcast-voiceover",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "is-elevenlabs-worth-it-youtube-automation",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
       "queries": []
@@ -567,6 +627,12 @@
       "queries": []
     },
     {
+      "slug": "koala-ai-review-for-affiliate-bloggers",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "koala-ai-review-for-affiliate-marketers",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
@@ -591,6 +657,12 @@
       "queries": []
     },
     {
+      "slug": "koala-ai-review-niche-site-blogging",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "koala-ai-vs-agility-writer-for-niche-sites",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
@@ -610,6 +682,18 @@
     },
     {
       "slug": "koala-ai-vs-cuppa-ai-blogging",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "koala-ai-vs-jasper-affiliate-marketers",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "koala-ai-vs-jasper-ai-affiliate-blogging",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
       "queries": []
@@ -669,6 +753,12 @@
       "queries": []
     },
     {
+      "slug": "n8n-automated-social-media-workflow",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "n8n-automated-youtube-workflow",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
@@ -711,6 +801,12 @@
       "queries": []
     },
     {
+      "slug": "speechify-review-college-students-adhd",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "speechify-review-for-students-with-dyslexia",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
@@ -729,6 +825,12 @@
       "queries": []
     },
     {
+      "slug": "speechify-vs-naturalreader-for-college-students",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
       "slug": "speechify-vs-naturalreader-for-dyslexia-students",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
@@ -742,6 +844,18 @@
     },
     {
       "slug": "speechify-vs-naturalreader-for-reading-pdfs",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "speechify-vs-naturalreader-for-voiceover-creators",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "speechify-vs-naturalreaders-commercial-voiceovers",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
       "queries": []
@@ -802,6 +916,12 @@
     },
     {
       "slug": "synthesia-vs-heygen-multilingual-training-videos",
+      "action": "refresh_or_merge",
+      "reason": "بلا ظهور بعد 60 يوماً",
+      "queries": []
+    },
+    {
+      "slug": "synthesia-vs-heygen-online-course-creators",
       "action": "refresh_or_merge",
       "reason": "بلا ظهور بعد 60 يوماً",
       "queries": []
