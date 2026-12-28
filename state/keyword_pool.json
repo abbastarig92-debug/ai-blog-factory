@@ -1,29 +1,5 @@
 [
   {
-    "keyword": "speechify vs voicedream reader for professional mobile reading",
-    "cluster": "voice-ai",
-    "intent": "transactional",
-    "est_volume": 380,
-    "est_difficulty": 26,
-    "format": "comparison",
-    "why_winnable": "Targets productivity-focused professionals rather than the broader 'student' market dominated by high-authority ed-tech sites.",
-    "search_promise": "Comparison of OCR accuracy for technical documents and mobile app stability for long-form professional reading.",
-    "slug": "speechify-vs-voicedream-reader-for-professional-mobile-reading",
-    "paid_tool": "Speechify"
-  },
-  {
-    "keyword": "elevenlabs vs wellsaid labs for professional corporate narration",
-    "cluster": "voice-ai",
-    "intent": "transactional",
-    "est_volume": 320,
-    "est_difficulty": 28,
-    "format": "comparison",
-    "why_winnable": "Targets corporate budget holders comparing premium tools rather than hobbyists looking for free alternatives.",
-    "search_promise": "Side-by-side audio samples of corporate-style voices and a breakdown of commercial licensing rights for each platform.",
-    "slug": "elevenlabs-vs-wellsaid-labs-for-professional-corporate-narration",
-    "paid_tool": "ElevenLabs"
-  },
-  {
     "keyword": "best ai voice cloning tool for faceless youtube short clips",
     "cluster": "voice-ai",
     "intent": "commercial",
