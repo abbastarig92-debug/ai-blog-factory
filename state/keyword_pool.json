@@ -1,5 +1,29 @@
 [
   {
+    "keyword": "speechify vs voicedream reader for professional mobile reading",
+    "cluster": "voice-ai",
+    "intent": "transactional",
+    "est_volume": 380,
+    "est_difficulty": 26,
+    "format": "comparison",
+    "why_winnable": "Targets productivity-focused professionals rather than the broader 'student' market dominated by high-authority ed-tech sites.",
+    "search_promise": "Comparison of OCR accuracy for technical documents and mobile app stability for long-form professional reading.",
+    "slug": "speechify-vs-voicedream-reader-for-professional-mobile-reading",
+    "paid_tool": "Speechify"
+  },
+  {
+    "keyword": "elevenlabs vs wellsaid labs for professional corporate narration",
+    "cluster": "voice-ai",
+    "intent": "transactional",
+    "est_volume": 320,
+    "est_difficulty": 28,
+    "format": "comparison",
+    "why_winnable": "Targets corporate budget holders comparing premium tools rather than hobbyists looking for free alternatives.",
+    "search_promise": "Side-by-side audio samples of corporate-style voices and a breakdown of commercial licensing rights for each platform.",
+    "slug": "elevenlabs-vs-wellsaid-labs-for-professional-corporate-narration",
+    "paid_tool": "ElevenLabs"
+  },
+  {
     "keyword": "best ai voice cloning tool for faceless youtube short clips",
     "cluster": "voice-ai",
     "intent": "commercial",
@@ -69,54 +93,6 @@
     "why_winnable": "Creators are looking for global reach; this targets the 'how-to' intent which leads naturally to tool recommendations.",
     "search_promise": "A workflow for exporting SRT files and using ElevenLabs or Rask to sync audio in new languages.",
     "slug": "how-to-translate-youtube-videos-with-ai-dubbing",
-    "paid_tool": ""
-  },
-  {
-    "keyword": "elevenlabs vs wellsaid labs for professional corporate narration",
-    "cluster": "voice-ai",
-    "intent": "transactional",
-    "est_volume": 320,
-    "est_difficulty": 28,
-    "format": "comparison",
-    "why_winnable": "Targets corporate budget holders comparing premium tools rather than hobbyists looking for free alternatives.",
-    "search_promise": "Side-by-side audio samples of corporate-style voices and a breakdown of commercial licensing rights for each platform.",
-    "slug": "elevenlabs-vs-wellsaid-labs-for-professional-corporate-narration",
-    "paid_tool": "ElevenLabs"
-  },
-  {
-    "keyword": "koala ai review for automated amazon affiliate product roundups",
-    "cluster": "writing-ai",
-    "intent": "commercial",
-    "est_volume": 280,
-    "est_difficulty": 24,
-    "format": "review",
-    "why_winnable": "Highly specific affiliate marketing use case that the developer (Koala) specifically optimized for, but major SEO sites haven't covered in-depth.",
-    "search_promise": "A walkthrough showing the exact 'Amazon Product Roundup' workflow and a quality assessment of the generated affiliate links and formatting.",
-    "slug": "koala-ai-review-for-automated-amazon-affiliate-product-roundups",
-    "paid_tool": "Koala AI"
-  },
-  {
-    "keyword": "speechify vs voicedream reader for professional mobile reading",
-    "cluster": "voice-ai",
-    "intent": "transactional",
-    "est_volume": 380,
-    "est_difficulty": 26,
-    "format": "comparison",
-    "why_winnable": "Targets productivity-focused professionals rather than the broader 'student' market dominated by high-authority ed-tech sites.",
-    "search_promise": "Comparison of OCR accuracy for technical documents and mobile app stability for long-form professional reading.",
-    "slug": "speechify-vs-voicedream-reader-for-professional-mobile-reading",
-    "paid_tool": "Speechify"
-  },
-  {
-    "keyword": "best n8n nodes for automated pinterest pin creation from blog posts",
-    "cluster": "automation",
-    "intent": "informational",
-    "est_volume": 210,
-    "est_difficulty": 19,
-    "format": "listicle",
-    "why_winnable": "Long-tail technical query for n8n users; low competition because it requires specific workflow knowledge that generalist sites lack.",
-    "search_promise": "A list of essential nodes (HTTP Request, Pinterest, and Image Manipulation) with a visual logic map for the automation.",
-    "slug": "best-n8n-nodes-for-automated-pinterest-pin-creation-from-blog-posts",
     "paid_tool": ""
   }
 ]
