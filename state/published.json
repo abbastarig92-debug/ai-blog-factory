@@ -2958,5 +2958,21 @@
     "keyword": "elevenlabs vs wellsaid labs for professional corporate narration",
     "cluster": "voice-ai",
     "draft": false
+  },
+  {
+    "slug": "use-n8n-automated-newsletter-curation",
+    "title": "How to Use n8n for Automated Newsletter Curation (AI)",
+    "date": "2026-12-29T13:34:11+00:00",
+    "keyword": "how to use n8n for automated newsletter curation",
+    "cluster": "automation",
+    "draft": false
+  },
+  {
+    "slug": "koala-ai-vs-jasper-seo-blog-automation",
+    "title": "Koala AI vs Jasper for SEO Blog Automation",
+    "date": "2026-12-29T13:37:42+00:00",
+    "keyword": "koala ai vs jasper for seo blog automation",
+    "cluster": "writing-ai",
+    "draft": false
   }
 ]

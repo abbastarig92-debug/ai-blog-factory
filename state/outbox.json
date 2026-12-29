@@ -8516,5 +8516,51 @@
     "slug": "elevenlabs-vs-wellsaid-corporate-narration",
     "url": "https://abbastarig92-debug.github.io/ai-blog-factory/blog/elevenlabs-vs-wellsaid-corporate-narration/",
     "status": "queued"
+  },
+  {
+    "x": "Cutting 6+ hours of manual feed scanning down to 10 minutes: wiring n8n with an LLM filter turns curation into a 5-cent automated pipeline where you only handle final edits. Step-by-step build: https://abbastarig92-debug.github.io/ai-blog-factory/blog/use-n8n-automated-newsletter-curation/",
+    "linkedin": "Most newsletter creators spend 80% of their prep time gathering links and only 20% on editorial insight. Flipping that ratio doesn't require an enterprise SaaS budget—just a structured ingestion and scoring pipeline.\n\nBy routing RSS feeds, APIs, and community sources through a self-hosted n8n workflow, an LLM can parse, deduplicate, and score content against your editorial criteria automatically. Execution costs remain fractions of a cent per run.\n\nThis shifts your role from an exhausted internet researcher to a high-level editor who simply approves the best cuts. Here is the complete build: https://abbastarig92-debug.github.io/ai-blog-factory/blog/use-n8n-automated-newsletter-curation/",
+    "reddit": {
+      "subreddit_suggestions": [
+        "r/n8n",
+        "r/selfhosted",
+        "r/NewsletterCreators"
+      ],
+      "title": "Built an automated newsletter curation pipeline in n8n so I only spend time editing (workflow breakdown)",
+      "comment_first_body": "Manual source hunting was eating up 5-8 hours every week before writing even started. I built a workflow in n8n that pulls from selected RSS feeds and subreddits, filters out duplicates via a hash check, and passes content to an LLM node to grade relevance against specific editorial criteria. High-scoring items get formatted and dropped directly into a Notion queue. This cuts weekly research down to a 15-minute editorial pass. Complete node logic and setup guide here: https://abbastarig92-debug.github.io/ai-blog-factory/blog/use-n8n-automated-newsletter-curation/"
+    },
+    "newsletter": "If you curate a weekly roundup, the primary bottleneck isn't writing—it's the endless tabs, RSS scanning, and source validation. You can eliminate almost all of that manual overhead using an automation engine like n8n paired with targeted LLM calls. Instead of hunting for content, configure scheduled nodes to fetch feeds, de-duplicate stories, and score incoming links against your specific editorial guidelines. The system outputs a pre-filtered digest directly into your CMS or Notion workspace for pennies per run. This shifts your operational role from tedious web scraper to high-leverage editor, protecting your voice while reclaiming hours every week. Read the full implementation guide: https://abbastarig92-debug.github.io/ai-blog-factory/blog/use-n8n-automated-newsletter-curation/",
+    "pinterest": "Build an automated newsletter curation pipeline using n8n and AI. Filter feeds, score top links, and switch from manual researcher to editor for near-zero cost.",
+    "quora_targets": [
+      "How can I automate email newsletter curation?",
+      "What are the best practical workflows for n8n?",
+      "How can AI be used to curate content without losing editorial quality?"
+    ],
+    "slug": "use-n8n-automated-newsletter-curation",
+    "url": "https://abbastarig92-debug.github.io/ai-blog-factory/blog/use-n8n-automated-newsletter-curation/",
+    "status": "queued"
+  },
+  {
+    "x": "Koala AI integrates real-time SERP data for one-click SEO articles, while Jasper operates as a multi-channel team workspace. Choose raw SEO velocity or broad campaign management. Read the full breakdown: https://abbastarig92-debug.github.io/ai-blog-factory/blog/koala-ai-vs-jasper-seo-blog-automation/",
+    "linkedin": "Most AI writing tools get lumped into the same category, but Koala AI and Jasper solve fundamentally different problems for content teams.\n\nIf your priority is high-volume SEO, Koala AI functions as a hands-off engine that pulls live SERP data to produce structured, rank-ready posts. Jasper, by contrast, excels as a collaborative workspace for marketing teams managing campaign copy, brand voice, and multi-channel assets.\n\nDeciding between them comes down to whether you need an automated SEO publishing workflow or an enterprise copywriting hub. Read our complete comparison: https://abbastarig92-debug.github.io/ai-blog-factory/blog/koala-ai-vs-jasper-seo-blog-automation/",
+    "reddit": {
+      "subreddit_suggestions": [
+        "r/SEO",
+        "r/ContentMarketing",
+        "r/Blogging"
+      ],
+      "title": "Koala AI vs Jasper for SEO blog automation: Functional breakdown",
+      "comment_first_body": "If you are trying to choose between Koala AI and Jasper for scaling content, the distinction comes down to your primary workflow.\n\nKoala AI is built specifically for SEO blog output. It pulls real-time SERP data and generates long-form, structured articles in a single prompt with minimal editing required for publishing.\n\nJasper is designed as a centralized copywriting workspace for marketing teams. It handles brand voice guidelines, template libraries, and multi-channel campaigns (email, social, ads) alongside blog posts.\n\nIf your goal is pure blog automation and search rankings, Koala is usually the leaner choice. If you need a shared hub for full-funnel marketing assets, Jasper justifies its tier.\n\nDetailed side-by-side comparison: https://abbastarig92-debug.github.io/ai-blog-factory/blog/koala-ai-vs-jasper-seo-blog-automation/"
+    },
+    "newsletter": "Choosing the right AI writing platform depends heavily on your team's core focus: pure SEO production or multi-channel campaign management. In our latest breakdown of Koala AI versus Jasper, we compare how each tool handles long-form blog automation. Koala AI functions as a dedicated publishing engine, leveraging live SERP data to draft search-optimized posts with high efficiency. Jasper, on the other hand, provides a collaborative environment tailored for marketing teams that require custom brand voices, project management, and versatile copy generation across social, email, and web. Read the full analysis to decide which tool belongs in your stack: https://abbastarig92-debug.github.io/ai-blog-factory/blog/koala-ai-vs-jasper-seo-blog-automation/",
+    "pinterest": "Koala AI vs Jasper for SEO blog automation. Compare Koala's native SERP publishing engine against Jasper's collaborative copywriting workspace to find the right tool for your content strategy.",
+    "quora_targets": [
+      "Which AI writer is best for SEO blogging: Koala AI or Jasper?",
+      "Is Jasper AI better than Koala AI for long-form content?",
+      "What are the main differences between Koala AI and Jasper AI?"
+    ],
+    "slug": "koala-ai-vs-jasper-seo-blog-automation",
+    "url": "https://abbastarig92-debug.github.io/ai-blog-factory/blog/koala-ai-vs-jasper-seo-blog-automation/",
+    "status": "queued"
   }
 ]
