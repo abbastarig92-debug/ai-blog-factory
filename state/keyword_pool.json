@@ -1,29 +1,5 @@
 [
   {
-    "keyword": "best speechify alternatives for proofreading long-form articles",
-    "cluster": "voice-ai",
-    "intent": "commercial",
-    "est_volume": 310,
-    "est_difficulty": 21,
-    "format": "alternatives",
-    "why_winnable": "Writers use TTS to 'hear' typos. This specific utility is underserved compared to the general 'dyslexia' or 'student' use cases dominated by big sites.",
-    "search_promise": "A curated list of TTS tools that offer the best natural flow for detecting grammatical errors and awkward phrasing in long-form text.",
-    "slug": "best-speechify-alternatives-for-proofreading-long-form-articles",
-    "paid_tool": "Speechify"
-  },
-  {
-    "keyword": "elevenlabs review for language learning content creators",
-    "cluster": "voice-ai",
-    "intent": "commercial",
-    "est_volume": 290,
-    "est_difficulty": 24,
-    "format": "review",
-    "why_winnable": "Most reviews are generic. Targeting 'language learning content creators' allows for a deep dive into accent accuracy and phonetic controls that general reviews ignore.",
-    "search_promise": "Audio samples of specific regional accents and a guide on using the Speech-to-Speech feature to create perfect pronunciation guides.",
-    "slug": "elevenlabs-review-for-language-learning-content-creators",
-    "paid_tool": "ElevenLabs"
-  },
-  {
     "keyword": "best ai voice cloning tool for faceless youtube short clips",
     "cluster": "voice-ai",
     "intent": "commercial",
