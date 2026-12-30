@@ -1,5 +1,29 @@
 [
   {
+    "keyword": "koala writer vs jasper ai for niche site owners",
+    "cluster": "writing-ai",
+    "intent": "commercial",
+    "est_volume": 290,
+    "est_difficulty": 19,
+    "format": "comparison",
+    "why_winnable": "Niche site creators want zero-fluff comparisons focused on SEO formatting, live web scraping accuracy, and bulk publishing features, which high-authority general tech blogs skim over.",
+    "search_promise": "An unedited article output test from both tools, cost per 1,000 published words, and direct integration breakdown with WordPress/Shopify.",
+    "slug": "koala-writer-vs-jasper-ai-for-niche-site-owners",
+    "paid_tool": "Koala AI"
+  },
+  {
+    "keyword": "elevenlabs vs play ht for youtube voiceovers",
+    "cluster": "voice-ai",
+    "intent": "commercial",
+    "est_volume": 320,
+    "est_difficulty": 24,
+    "format": "comparison",
+    "why_winnable": "Serps are dominated by general brand homepages and generic reviews that fail to focus specifically on YouTube voiceover workflow, latency, and emotional expression controls.",
+    "search_promise": "A side-by-side audio quality benchmark, pricing tier breakdown per monthly audio minute, and a direct decision matrix for faceless YouTubers.",
+    "slug": "elevenlabs-vs-play-ht-for-youtube-voiceovers",
+    "paid_tool": "ElevenLabs"
+  },
+  {
     "keyword": "best ai voice cloning tool for faceless youtube short clips",
     "cluster": "voice-ai",
     "intent": "commercial",
