@@ -1,29 +1,5 @@
 [
   {
-    "keyword": "koala ai review for automated affiliate product roundups",
-    "cluster": "writing-ai",
-    "intent": "transactional",
-    "est_volume": 300,
-    "est_difficulty": 19,
-    "format": "review",
-    "why_winnable": "Most Koala reviews are generic; focusing on the 'affiliate product roundup' workflow targets a specific pain point for niche site owners.",
-    "search_promise": "A hands-on test showing exactly how Koala AI handles Amazon product data and formatting for affiliate articles.",
-    "slug": "koala-ai-review-for-automated-affiliate-product-roundups",
-    "paid_tool": "Koala AI"
-  },
-  {
-    "keyword": "is speechify premium worth it for heavy reading workloads",
-    "cluster": "voice-ai",
-    "intent": "commercial",
-    "est_volume": 350,
-    "est_difficulty": 24,
-    "format": "review",
-    "why_winnable": "Targets the 'is it worth it' intent which captures users at the final stage of the funnel, specifically those with high-volume needs.",
-    "search_promise": "A cost-benefit analysis of the premium features compared to free alternatives for users processing 50+ pages a day.",
-    "slug": "is-speechify-premium-worth-it-for-heavy-reading-workloads",
-    "paid_tool": "Speechify"
-  },
-  {
     "keyword": "elevenlabs vs murf ai for faceless youtube channels",
     "cluster": "voice-ai",
     "intent": "commercial",
